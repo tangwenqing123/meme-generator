@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Cordova platforms (auto-generated)
+platforms/
+
+# Cordova plugins (auto-generated)
+plugins/
+
+# IDE/Editor
+.idea/
+.vscode/
+
+# macOS
+.DS_Store
